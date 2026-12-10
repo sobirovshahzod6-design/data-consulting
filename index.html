@@ -278,7 +278,8 @@ footer .fb{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-
 footer .sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 footer .sites a{display:flex;flex-direction:column;gap:4px;padding:22px 24px;border-radius:var(--r);border:1px solid #ffffff26;text-decoration:none;transition:border-color .2s,background .2s}
 footer .sites a:hover{border-color:var(--or);background:#ffffff08}
-footer .sites b{font:600 20px "Noto Serif Display",serif;color:var(--paper)}
+footer .sites .lg{display:block;height:44px;max-width:100%;background:var(--paper);-webkit-mask:var(--m) no-repeat left center/contain;mask:var(--m) no-repeat left center/contain;margin-bottom:12px;transition:background .2s}
+footer .sites a:hover .lg{background:#fff}
 footer .sites span{color:#e0a17d;font-size:14px}
 footer .logo{background:var(--or)}
 .mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;justify-content:center;box-shadow:0 12px 30px #0004;transform:translateY(120%);transition:transform .3s}
@@ -517,8 +518,8 @@ footer .logo{background:var(--or)}
 <footer><div class="wrap">
  <div class="eco"><span class="kick" style="color:#c9c0b2"><span class="brush">家</span>DATA ekotizimi</span>
   <div class="sites">
-   <a href="https://datamaktab.uz" target="_blank" rel="noopener"><b>DATA xalqaro maktabi</b><span>datamaktab.uz ↗</span></a>
-   <a href="https://datatalim.uz" target="_blank" rel="noopener"><b>DATA Ta'lim</b><span>datatalim.uz ↗</span></a>
+   <a href="https://datamaktab.uz" target="_blank" rel="noopener" aria-label="DATA xalqaro maktabi — datamaktab.uz"><i class="lg" style="--m:url(img/logo-maktab.png);aspect-ratio:579/126"></i><span>datamaktab.uz ↗</span></a>
+   <a href="https://datatalim.uz" target="_blank" rel="noopener" aria-label="DATA Ta'lim stansiyasi — datatalim.uz"><i class="lg" style="--m:url(img/logo-talim.png);aspect-ratio:900/187"></i><span>datatalim.uz ↗</span></a>
   </div></div>
  <div class="fb"><span class="logo"></span><span>© DATA Consulting · Xitoyda oliy ta'lim</span><span>Grant, qabul va viza qarori universitet va rasmiy organlar ixtiyorida.</span></div>
 </div></footer>
