@@ -272,8 +272,14 @@ input:focus,select:focus{border-color:var(--ink);outline:none}
 .contacts .ic{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;flex:none;font:20px "Ma Shan Zheng",cursive}
 @media(max-width:860px){.apply .cols{grid-template-columns:1fr}.row2{grid-template-columns:1fr}form{padding:24px}}
 
-footer{background:var(--ink);color:#c9c0b2;padding:40px 0 100px;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer{background:var(--ink);color:#c9c0b2;padding:56px 0 100px;font-size:14px}
+footer .wrap{display:grid;gap:36px}
+footer .fb{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;border-top:1px solid #ffffff1f;padding-top:28px}
+footer .sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+footer .sites a{display:flex;flex-direction:column;gap:4px;padding:22px 24px;border-radius:var(--r);border:1px solid #ffffff26;text-decoration:none;transition:border-color .2s,background .2s}
+footer .sites a:hover{border-color:var(--or);background:#ffffff08}
+footer .sites b{font:600 20px "Noto Serif Display",serif;color:var(--paper)}
+footer .sites span{color:#e0a17d;font-size:14px}
 footer .logo{background:var(--or)}
 .mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;justify-content:center;box-shadow:0 12px 30px #0004;transform:translateY(120%);transition:transform .3s}
 .mcta.show{transform:none}
@@ -508,7 +514,14 @@ footer .logo{background:var(--or)}
 <div class="hills" aria-hidden="true"></div>
 </main>
 
-<footer><div class="wrap"><span class="logo"></span><span>© DATA Consulting · Xitoyda oliy ta'lim · DATA ta'lim ekotizimi qismi</span><span>Grant, qabul va viza qarori universitet va rasmiy organlar ixtiyorida.</span></div></footer>
+<footer><div class="wrap">
+ <div class="eco"><span class="kick" style="color:#c9c0b2"><span class="brush">家</span>DATA ekotizimi</span>
+  <div class="sites">
+   <a href="https://datamaktab.uz" target="_blank" rel="noopener"><b>DATA xalqaro maktabi</b><span>datamaktab.uz ↗</span></a>
+   <a href="https://datatalim.uz" target="_blank" rel="noopener"><b>DATA Ta'lim</b><span>datatalim.uz ↗</span></a>
+  </div></div>
+ <div class="fb"><span class="logo"></span><span>© DATA Consulting · Xitoyda oliy ta'lim</span><span>Grant, qabul va viza qarori universitet va rasmiy organlar ixtiyorida.</span></div>
+</div></footer>
 <a class="btn mcta" id="mcta" href="#ariza">Bepul konsultatsiya</a>
 
 <script>
